@@ -3,7 +3,6 @@
 This is the research prototype implementation. It is not clinical software.
 The graph is compiled on import, but no model inference runs until a message is sent.
 """
-from __future__ import annotations
 
 # Consolidated Kaggle Version 2.3 research prototype (reconstructed source)
 # Based on the user's supplied Kaggle notebook and Experiments 133/135/136.
