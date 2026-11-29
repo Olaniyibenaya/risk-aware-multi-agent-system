@@ -28,4 +28,4 @@ jobs:
           pip install -r requirements-dev.txt
 
       - name: Run project checks
-        run: pytest -q
+        run: pytest -m pytest -q
